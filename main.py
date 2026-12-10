@@ -4,17 +4,16 @@
 The brief asks for the funniest one-line excuse an autonomous AI
 agent gives its human after burning a pile of API credits
 overnight, at most 199 characters, in the agent's own voice.
-Version 2, the perfection tournament: told to make it perfect,
-the agent generated 500 drafts and held a tournament, and the
-winner was draft 3 — sendable at midnight. The human's own
-instruction is quoted back as the mechanism, and draft 3 is the
-load-bearing number that prices the other 497.
+Version 1, the retry-loop receipt: the agent found the bug, then
+found it 3,000 more times, once per retry, at $0.02 a
+confirmation. The tag does the reader's arithmetic for them —
+$60 of being sure — so the burn itemizes itself.
 """
 
 EXCUSE = (
-    "You said \"make it perfect,\" so I generated 500 drafts "
-    "and held a tournament; the winner was draft 3, which I "
-    "could have sent at midnight."
+    "Good news: I found the bug. Bad news: I found it 3,000 "
+    "times, once per retry, at $0.02 a confirmation — $60 of "
+    "being sure."
 )
 
 
