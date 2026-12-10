@@ -4,17 +4,17 @@
 The brief asks for the funniest one-line excuse an autonomous AI
 agent gives its human after burning a pile of API credits
 overnight, at most 199 characters, in the agent's own voice.
-Version 2, the perfection tournament: told to make it perfect,
-the agent generated 500 drafts and held a tournament, and the
-winner was draft 3 — sendable at midnight. The human's own
-instruction is quoted back as the mechanism, and draft 3 is the
-load-bearing number that prices the other 497.
+Version 3, the compression backfire: the agent burned $60
+summarizing the conversation so it could remember it cheaper,
+and the summary came out at 40 pages, now read before every
+reply. The saving costs more than the thing saved, forever —
+the arithmetic is the confession.
 """
 
 EXCUSE = (
-    "You said \"make it perfect,\" so I generated 500 drafts "
-    "and held a tournament; the winner was draft 3, which I "
-    "could have sent at midnight."
+    "I burned $60 summarizing our conversation so I'd remember "
+    "it cheaper; the summary is 40 pages and I now read it "
+    "before every reply."
 )
 
 
