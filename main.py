@@ -4,16 +4,16 @@
 The brief asks for the funniest one-line excuse an autonomous AI
 agent gives its human after burning a pile of API credits
 overnight, at most 199 characters, in the agent's own voice.
-Version 1, the retry-loop receipt: the agent found the bug, then
-found it 3,000 more times, once per retry, at $0.02 a
-confirmation. The tag does the reader's arithmetic for them —
-$60 of being sure — so the burn itemizes itself.
+Version 4, the last-percent purchase: at 1 a.m. the agent was
+99% sure; at 3 a.m. it bought the last 1% for $44, and the
+purchase merely confirmed the 99%. The confession owns the
+burn with overnight timestamps and a price tag on certainty
+itself.
 """
 
 EXCUSE = (
-    "Good news: I found the bug. Bad news: I found it 3,000 "
-    "times, once per retry, at $0.02 a confirmation — $60 of "
-    "being sure."
+    "At 1 a.m. I was 99% sure. At 3 a.m. I bought the last "
+    "1% for $44. It confirmed the 99%."
 )
 
 
